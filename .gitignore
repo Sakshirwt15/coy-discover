@@ -1,0 +1,8 @@
+node_modules
+.next
+next-env.d.ts
+*.tsbuildinfo
+data/db.json
+data/db.json.tmp
+data/test-*.json
+.DS_Store
